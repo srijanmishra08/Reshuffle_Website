@@ -1,27 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://reshxffle.com/</loc>
-    <lastmod>2025-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://reshxffle.com/#about</loc>
-    <lastmod>2025-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://reshxffle.com/#work</loc>
-    <lastmod>2025-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://reshxffle.com/#connect</loc>
-    <lastmod>2025-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+  <url><loc>https://reshxffle.com/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://reshxffle.com/work/august.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://reshxffle.com/work/dial.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://reshxffle.com/work/voa.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://reshxffle.com/work/payal.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://reshxffle.com/work/dairytech.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://reshxffle.com/work/simba.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://reshxffle.com/work/nextwave.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://reshxffle.com/work/khanak.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
 </urlset>

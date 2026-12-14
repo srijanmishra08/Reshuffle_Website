@@ -31,3 +31,6 @@ downloads/metadata/*
 # ...but portfolio reels are part of the site
 !assets/projects/*.mp4
 .vercel
+
+# Private document
+dial 1975 (1).pdf
